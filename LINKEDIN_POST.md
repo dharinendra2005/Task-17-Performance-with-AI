@@ -14,6 +14,6 @@ Here is how I approached the optimization:
 Key takeaway: Always profile first to locate real bottlenecks, choose the right data structures before micro-optimizing, and verify correctness automatically after every change.
 
 Check out the complete project, benchmark results, and optimization notes on GitHub:
-<GITHUB_REPOSITORY_URL>
+https://github.com/dharinendra2005/Task-17-Performance-with-AI
 
 #Python #PerformanceOptimization #SoftwareEngineering #Pytest #Profiling #Internship #CleanCode
